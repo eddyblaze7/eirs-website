@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Blob from '../components/Blob.astro';
+import Download from '../components/Download.astro';
+import { services } from '../data/services.mjs';
+import { site } from '../data/site.mjs';
+---
+<Base title="Edd Innovation Solutions, maker of EIRS" description="EIRS answers questions about your own documents on your own Windows computer, and shows the page behind each answer. Free for 30 days.">
+  <section class="hero">
+    <div>
+      <h1>Ask your documents. See the page behind the answer.</h1>
+      <p class="lead">EIRS reads your PDF, Word, Excel and PowerPoint files and answers questions about them. It runs on your own Windows computer, so your documents stay there and you can work without internet.</p>
+      <p class="act"><Download /><a href="/eirs/">See how EIRS works</a></p>
+      <p class="note">Free for 30 days. Then {site.studentPrice} for students or {site.researcherPrice} for researchers.</p>
+    </div>
+    <Hero />
+  </section>
+
+  <section class="split">
+    <h2>For work where the source matters</h2>
+    <div class="uses">
+      <article><h3>Students and researchers</h3><p>Put your articles, reports and interview notes in one place. Ask what a study found, how many people it interviewed, or which weaknesses the author names.</p></article>
+      <article><h3>Teams with poor internet</h3><p>EIRS needs the internet once, to get its language models. Colleagues can copy those from a USB stick instead of downloading them again.</p></article>
+      <article><h3>Offices with private files</h3><p>EIRS does not send your documents, questions or answers to us or to anyone else. Everything is kept on the computer you use.</p></article>
+    </div>
+  </section>
+
+  <section class="shot">
+    <h2>A question, its answer and its page, side by side</h2>
+    <img src="/img/window.webp" width="1276" height="720" alt="The EIRS window: chats and documents on the left, an answer with its sources in the middle, and the source page with a marked sentence on the right" />
+    <p class="note">EIRS with a sample report.</p>
+  </section>
+
+  <section class="company">
+    <svg viewBox="0 0 470 460" aria-hidden="true">
+      <Blob x={150} y={60} d={170} r={48} n={13} fill="#0791b0" />
+      <Blob x={320} y={60} d={170} r={48} n={13} turn={90} fill="#0791b0" />
+      <Blob x={64} y={145} d={170} r={48} n={13} fill="#7ea9ea" />
+      <circle cx="405" cy="145" r="48" fill="#7ea9ea" />
+      <Blob x={150} y={230} d={170} r={48} n={13} turn={90} fill="#0791b0" />
+      <circle cx="64" cy="315" r="48" fill="#7ea9ea" />
+      <Blob x={235} y={315} d={170} r={48} n={13} fill="#7ea9ea" />
+      <Blob x={150} y={400} d={170} r={48} n={13} fill="#0791b0" />
+    </svg>
+    <div>
+      <h2>Edd Innovation Solutions, the company behind EIRS</h2>
+      <p>We are a registered business in Accra, Ghana. We build custom software, automate repetitive work, and develop private AI tools that help teams find and use information in their own documents.</p>
+      <ul class="what">{services.map((s) => <li>{s.name}</li>)}</ul>
+      <p class="act"><a class="btn light" href="/services/">See our services</a><a href="/contact/">Contact us</a></p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { services } from '../data/services.mjs';
+import { site } from '../data/site.mjs';
+const clients = ['Small businesses', 'Entrepreneurs', 'Professional firms', 'Corporate and operational teams', 'Digital marketing agencies', 'Schools and training centres'];
+---
+<Base title="Services of Edd Innovation Solutions" description="Custom software, business automation, private AI, and technical consulting and training from Accra, Ghana.">
+  <section class="hero short"><div>
+    <h1>Software and training for the way you work</h1>
+    <p class="lead">Besides EIRS, we build custom software, automate repetitive work, develop private AI tools and train teams. Each project starts from the problem you have today.</p>
+    <p class="act"><a class="btn" href={`mailto:${site.email}?subject=A%20project%20for%20Edd%20Innovation%20Solutions`}>Discuss your project</a></p>
+  </div></section>
+
+  <section class="split">
+    <h2>What we do</h2>
+    <dl class="facts">{services.map((s) => <div><dt>{s.name}</dt><dd><b>{s.need}</b> {s.offer}</dd></div>)}</dl>
+  </section>
+
+  <section class="split">
+    <div><h2>How we work together</h2><p>We agree the scope and the costs in writing before we build anything.</p></div>
+    <ol class="steps four">
+      <li><h3>Understand</h3><p>We walk through your current process, its data, and where delays or manual work occur.</p></li>
+      <li><h3>Agree</h3><p>The quote states what you get, when, the support terms and any third-party costs.</p></li>
+      <li><h3>Build and test</h3><p>We build what we agreed and test it.</p></li>
+      <li><h3>Hand over</h3><p>You get the finished work, ready for your team to use.</p></li>
+    </ol>
+  </section>
+
+  <section class="company people">
+    <div>
+      <h2>Led by Edmund Amarh</h2>
+      <p>Edmund is the founder and technology consultant of Edd Innovation Solutions. The work brings together Python software development, business process automation and AI engineering, and includes teaching programming through practical projects.</p>
+      <p class="act"><a class="btn light" href="/contact/">Contact us</a></p>
+    </div>
+    <div>
+      <h3>We work with</h3>
+      <ul class="what">{clients.map((c) => <li>{c}</li>)}</ul>
+    </div>
+  </section>
+</Base>

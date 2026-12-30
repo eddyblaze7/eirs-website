@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import Download from '../components/Download.astro';
+import { site } from '../data/site.mjs';
+const needs = [
+  ['Windows', '64-bit Windows 10 or 11'],
+  ['Processor', '64-bit Intel or AMD, best from about 2013 or later. Older ones, from about 2010, also work, but answers take about three times as long.'],
+  ['Memory', '8 GB or more. With less, EIRS can be very slow or may not start.'],
+  ['Free disk space', 'About 5 GB'],
+  ['Internet', 'Once, to get the models (3.8 GB). You can also copy them from a USB stick.'],
+];
+---
+<Base title="EIRS, the Enterprise Intelligence Retrieval System" description="What EIRS does, which files it reads and which computer it needs.">
+  <section class="hero product">
+    <div>
+      <h1>EIRS finds the answer in your files and shows you where</h1>
+      <p class="lead">The Enterprise Intelligence Retrieval System looks for the passages that fit your question. A language model on your own computer then writes an answer from them.</p>
+      <p class="act"><Download /><a href="/EIRS-manual.pdf">Read the manual (PDF)</a></p>
+    </div>
+    <img class="shield" src="/img/eirs.webp" width="320" height="320" alt="The EIRS shield" />
+  </section>
+
+  <section class="split">
+    <h2>Three steps to a first answer</h2>
+    <ol class="steps">
+      <li><h3>Add your documents</h3><p>Drag them into the window. EIRS makes its own copy and reads it, scanned pages in English included.</p></li>
+      <li><h3>Ask a question</h3><p>Tick the documents you want to use and ask for a number, a reason, a list or a summary.</p></li>
+      <li><h3>Check the page</h3><p>Click a source under the answer. Its page opens beside it, with the closest sentence marked in yellow.</p></li>
+    </ol>
+  </section>
+
+  <section class="shot">
+    <h2>One window for reading, asking and checking</h2>
+    <img src="/img/window.webp" width="1276" height="720" alt="The EIRS window with an answer and its source page" />
+    <p class="note">EIRS with a sample report.</p>
+  </section>
+
+  <section class="split">
+    <h2>What you can do with it</h2>
+    <dl class="facts">
+      <div><dt>Six kinds of files</dt><dd>PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), CSV and text files.</dd></div>
+      <div><dt>Follow-up questions</dt><dd>Go on with "and in 2024?". EIRS shows the full question it understood.</dd></div>
+      <div><dt>One document or many</dt><dd>Answers come only from the documents you tick.</dd></div>
+      <div><dt>Word and PDF export</dt><dd>Save a chat with its questions, answers and sources.</dd></div>
+      <div><dt>A search in your chats</dt><dd>Find an old question or answer by a word in it.</dd></div>
+      <div><dt>A sign for weak matches</dt><dd>EIRS tells you when the pages it found fit your question less well.</dd></div>
+    </dl>
+  </section>
+
+  <section class="plain">
+    <h2>Check before you quote</h2>
+    <p>EIRS can make mistakes, even when it names a page. The page beside the answer is there so that you can check it. Quote the original document, and follow the rules of your school, publisher or employer on the use of AI.</p>
+    <p>EIRS is made and tested with English documents and questions. Other languages may give poorer answers.</p>
+  </section>
+
+  <section class="split" id="download">
+    <div>
+      <h2>Will it run on your computer?</h2>
+      <p>An answer takes from less than a minute to several minutes. On a very old computer it can take more than ten.</p>
+      <p class="act"><Download /></p>
+      <p class="note">
+        Version {site.version}, {site.installerSize}, free for 30 days.
+        {!site.downloadUrl && <span class="todo">To be added: download link</span>}
+      </p>
+      <p class="note">Windows may warn about the installer, because it is not digitally signed yet. <a href="/help/#install">What to do then</a></p>
+    </div>
+    <dl class="needs">{needs.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+  </section>
+</Base>

@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site.mjs';
+---
+<Base title="Privacy, EIRS and this website" description="What EIRS, this website and Edd Innovation Solutions do with your data.">
+  <article class="doc">
+    <h1>Privacy</h1>
+    <h2>In EIRS</h2>
+    <p>Your documents, questions and answers stay on your computer. EIRS does not send them to us or to anyone else.</p>
+    <p>EIRS uses the internet the first time it starts, to download its two models from Hugging Face, unless you take them from a folder. Hugging Face then sees your internet address, as with any download.</p>
+    <h2>On this website</h2>
+    <p>We set no cookies, and we use no advertising or visitor statistics. The company that hosts this website, Cloudflare, handles your internet address to show you the pages and to protect the site.</p>
+    <h2>When you write to us or buy a license</h2>
+    <p>We keep your name, email address, computer code, license key and order. We use them only to deliver the license, tell you when it ends, give support and keep our accounts.</p>
+    <p>For a Student license we also ask for a picture of your student ID. We use it only to check that you are a student, and delete it after that. Our email is with Gmail, a service of Google.</p>
+    <h2>Your questions</h2>
+    <p>To see, correct or remove what we keep about you, write to <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+  </article>
+</Base>

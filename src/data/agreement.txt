@@ -1,0 +1,111 @@
+EIRS LICENSE AGREEMENT
+
+Version 2.0, for EIRS 1.2.0 and later. It applies from the day you accept it.
+
+This is an agreement between you and Edd Innovation Solutions, a business registered in Ghana ("we"). It covers the Enterprise Intelligence Retrieval System for Windows ("EIRS") and the updates we give you. By choosing "I Agree" in the installer, you accept it. If you do not accept it, do not install EIRS.
+
+
+1. YOUR LICENSE
+
+EIRS is licensed to you, not sold. When you have paid, you may install and use it on one computer that you use yourself, until the last day of your package. There are two packages with the same features:
+
+- Student: 6 months. It is for people who are enrolled at a school or university, and only for their studies, not for paid work. We ask for a picture of a valid student ID when you buy or renew it.
+- Researcher: 1 year. It is for your studies, your research and your own work, including paid work.
+
+The license is for one person. You may move it to a new computer if you remove it from the old one. Your license key works on one computer only, so write to us for a new key when you move. The new key has the same last day.
+
+An organisation that wants to give EIRS to its staff, members or students needs an organisation license. Write to eddsinnovations@gmail.com.
+
+
+2. FREE TRIAL
+
+You may try EIRS free of charge for 30 days. After that, you can still read and export your chats, but you need a license to ask questions and add documents. Your documents stay yours either way.
+
+EIRS keeps the first and last day of your trial and your license key on your computer. They stay there when you remove EIRS, so that a new installation finds them. Nothing is sent to us. To buy a license, you send us your name and the code that EIRS shows for your computer.
+
+
+3. WHAT YOU MAY NOT DO
+
+You may not:
+
+- sell, rent, lend or share EIRS or your license key
+- publish copies of EIRS, or offer it to others as an online service
+- remove the names, notices or license texts in it
+- get around the trial or the license check
+- change EIRS, or take it apart to find its source code
+
+The last point does not apply where the law gives you that right. It also does not apply to the extent needed to change the open source libraries in EIRS, such as Qt, and to find and fix problems in those changes.
+
+
+4. PRICE
+
+You pay for one period of your package at a time: the price we tell you when you buy or renew, plus any tax shown there. Nothing renews by itself, and we never take money without your order. If you renew before your last day, the new period starts after it, so you lose no days.
+
+The price of a new period can be different from the last one.
+
+You can try EIRS free of charge for 30 days before you buy it, so a payment is final. Rights that the law gives you stay the same.
+
+
+5. YOUR DOCUMENTS AND YOUR PRIVACY
+
+Your documents, questions and answers belong to you. EIRS keeps them on your computer and does not send them to us or to anyone else.
+
+EIRS uses the internet the first time it starts, to download its two models from Hugging Face, unless you take them from a folder. Hugging Face then sees your internet address, as with any download.
+
+When you buy a license or write to us, we keep your name, email address, computer code, license key and order. We use them only to deliver the license, tell you when it ends, give support and keep our accounts. We use the picture of your student ID only to check that you are a student, and delete it after that.
+
+
+6. ANSWERS CAN BE WRONG
+
+EIRS writes its answers with a language model. An answer can be wrong, incomplete or out of date, even when it names a page. Check the source page before you rely on an answer, quote it or hand it in.
+
+EIRS does not give legal, medical, financial or security advice. You decide how you use the answers, and you follow the rules of your school, publisher or employer on the use of AI.
+
+Only add documents that you are allowed to use.
+
+
+7. UPDATES AND SUPPORT
+
+While your license is valid, you may install and use every update that we publish for EIRS. EIRS does not update itself: we tell you where to get the new installer.
+
+We answer support questions by email at eddsinnovations@gmail.com as well as we can, without a promised response time.
+
+
+8. SOFTWARE BY OTHERS
+
+EIRS includes software by others, such as Qt, Python, Tesseract and llama.cpp, and uses the models Gemma 4 and instructor-base. Their own licenses apply to those parts. You find them in EIRS under Settings, Licenses.
+
+Nothing in this agreement limits the rights that those licenses give you. You may replace the Qt files with your own version, as the notices explain.
+
+
+9. WARRANTY AND LIABILITY
+
+We provide EIRS "as is". We do not promise that it is free of errors, that it runs on every computer or that its answers are correct.
+
+As far as the law allows, we are not liable for lost data, lost profit, or decisions made on the basis of an answer. In total we are liable for no more than you paid for EIRS.
+
+These limits do not apply to intent, gross negligence, injury, or anything else for which the law does not allow a limit. They do not take away your rights as a consumer.
+
+
+10. WHEN THE LICENSE ENDS
+
+The trial ends after 30 days. A paid license ends on the last day of its period. EIRS shows that day, warns you from 14 days before it, and keeps working for 7 extra days after it.
+
+After that, you may keep EIRS on your computer to read and export your chats and open your documents. To ask questions and add documents, you need to renew your license.
+
+We may end a paid license if you seriously break this agreement and do not put that right within 14 days after we write to you. You then remove EIRS from your computer. Your documents and exported chats stay yours.
+
+
+11. EARLIER VERSIONS
+
+Versions before 1.1.2 were called ragGui and were given out under the MIT License. That license still applies to those copies. Version 1.1.2 came with version 1.0 of this agreement. This version applies to EIRS 1.2.0 and later.
+
+
+12. LAW AND CHANGES
+
+The law of Ghana applies, together with any consumer protection that you have where you live. If one part of this agreement is not valid, the rest still applies.
+
+We may change this agreement for new versions of EIRS. The version you accepted applies until you accept a new one.
+
+Questions: eddsinnovations@gmail.com
+Copyright (c) 2025-2026 Edd Innovation Solutions (Edmund Amarh). All rights reserved.

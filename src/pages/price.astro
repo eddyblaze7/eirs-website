@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Fill from '../components/Fill.astro';
+import Download from '../components/Download.astro';
+import { site } from '../data/site.mjs';
+---
+<Base title="Price of EIRS" description="Try EIRS free for 30 days. Then choose a Student or a Researcher license.">
+  <section class="hero short"><div>
+    <h1>Free for 30 days, then choose your license</h1>
+    <p class="lead">EIRS comes in two packages, Student and Researcher. Both have the same features. Nothing renews by itself, so you only pay when you choose to.</p>
+    <p class="act"><Download /></p>
+  </div></section>
+
+  <section class="offers">
+    <article>
+      <h2>EIRS Student</h2>
+      <p class="sum">{site.studentPrice}<small>for {site.studentPeriod}</small></p>
+      <ul>
+        <li>For your studies, not for paid work</li>
+        <li>One person, on one computer</li>
+        <li>New versions while your key is valid</li>
+        <li>We ask for a picture of a valid student ID</li>
+      </ul>
+    </article>
+    <article class="main">
+      <h2>EIRS Researcher</h2>
+      <p class="sum">{site.researcherPrice}<small>for {site.researcherPeriod}</small></p>
+      <ul>
+        <li>For research and your own work, paid work included</li>
+        <li>One person, on one computer</li>
+        <li>New versions while your key is valid</li>
+      </ul>
+    </article>
+    <article>
+      <h2>Schools and organisations</h2>
+      <p class="sum">Ask us</p>
+      <p>To give EIRS to staff, members or students, you need a license for organisations. Tell us how many computers you have.</p>
+      <p class="act"><a href={`mailto:${site.email}?subject=EIRS%20for%20an%20organisation`}>Write to {site.email}</a></p>
+    </article>
+  </section>
+
+  <section class="one"><p>You install the same program for both. Your license key decides whether EIRS opens as Student or as Researcher.</p></section>
+
+  <section class="split">
+    <h2>How to buy a license</h2>
+    <ol class="steps">
+      <li><h3>Send your code</h3><p>Click the trial button at the top of EIRS, choose Student or Researcher, then click <b>Write email</b>. The message already has the code of your computer. Add your name, and for Student a picture of your student ID.</p></li>
+      <li><h3>Pay</h3><p>Pay by <Fill k="payment" label="way to pay" />. Our reply gives you the number and the name to pay to.</p></li>
+      <li><h3>Paste your key</h3><p>We send you a license key by email. Paste it in EIRS and click <b>Activate</b>. EIRS then shows Student or Researcher at the top. You do not need internet for this step.</p></li>
+    </ol>
+  </section>
+
+  <section class="split">
+    <h2>When your key ends</h2>
+    <ol class="steps">
+      <li><h3>14 days before</h3><p>EIRS starts to warn you. If you renew early, you lose no days: the new time starts after your last day.</p></li>
+      <li><h3>7 extra days</h3><p>EIRS keeps working for a week after the last day.</p></li>
+      <li><h3>After that</h3><p>You can still read and export your chats. To ask questions and add documents, you need a new key.</p></li>
+    </ol>
+  </section>
+
+  <section class="plain">
+    <h2>Payments are final</h2>
+    <p>You can try everything before you buy, so we do not give refunds. The rights that the law gives you stay the same. Please test EIRS with your own documents first, on the computer you want to use. The full terms are in the <a href="/agreement/">license agreement</a>.</p>
+  </section>
+</Base>
