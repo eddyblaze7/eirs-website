@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Figtree Variable', Figtree, ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0c2430;
+  --color-soft: #3f5661;
+  --color-sky: #7ea9ea;
+  --color-mist: #a9c8f3;
+  --color-teal: #00566b;
+  --color-deep: #003f4f;
+  --color-aqua: #0791b0;
+  --color-mark: #ffd93b;
+  --color-line: #cfdae0;
+}
+
+/* Pages blend into each other in browsers that can do it. */
+@view-transition { navigation: auto; }
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+  body { @apply bg-white font-sans text-[17px] leading-relaxed text-ink antialiased; overflow-x: clip; }
+  h1, h2, h3 { text-wrap: balance; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  button, summary { cursor: pointer; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@utility shell { margin-inline: auto; width: 100%; max-width: 1240px; padding-inline: clamp(16px, 4vw, 32px); }
+@utility title { font-size: clamp(28px, 3.4vw, 42px); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; }
+
+/* Sections rise a little as they come into view. Everything stays readable without it. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+  }
+  .grow { animation: grow 0.5s ease-out both; transform-origin: left; }
+  .pop { animation: pop 0.22s ease-out; }
+  dialog[open]::backdrop { animation: fade 0.22s ease-out; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } @view-transition { navigation: none; } }
+@keyframes rise { from { transform: translateY(36px); } }
+@keyframes grow { from { background-size: 0% 100%; } }
+@keyframes pop { from { opacity: 0; transform: translateY(14px) scale(0.97); } }
+@keyframes fade { from { opacity: 0; } }

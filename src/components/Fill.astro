@@ -1,8 +1,0 @@
----
-import { site } from '../data/site.mjs';
-const { k, label } = Astro.props;
-const value = site[k];
----
-{!value ? <span class="todo">To be added: {label}</span>
-  : k === 'phone' ? <a href={`tel:${value.replace(/[^+\d]/g, '')}`}>{value}</a>
-  : <span>{value}</span>}

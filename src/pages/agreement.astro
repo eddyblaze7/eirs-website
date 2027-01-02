@@ -1,14 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import text from '../data/agreement.txt?raw';
-// The same text as in the installer. Replace src/data/agreement.txt when the agreement changes.
-const blocks = text.trim().split(/\n\s*\n+/).slice(1).map((b) => b.trim());
+import { Agreement } from '../views/Texts';
 ---
 <Base title="EIRS license agreement" description="The license agreement of EIRS, the same text as in the installer.">
-  <article class="doc">
-    <h1>EIRS license agreement</h1>
-    {blocks.map((b) => /^\d+\. [A-Z ,]+$/.test(b) ? <h2>{b.replace(/^(\d+\. .)(.*)$/, (_, a, c) => a + c.toLowerCase())}</h2>
-      : b.startsWith('- ') ? <ul>{b.split(/\n- /).map((l) => <li>{l.replace(/^- /, '')}</li>)}</ul>
-      : <p>{b}</p>)}
-  </article>
+  <Agreement />
 </Base>

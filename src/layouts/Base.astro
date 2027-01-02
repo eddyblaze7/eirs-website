@@ -1,12 +1,12 @@
 ---
 import '@fontsource-variable/figtree';
-import '../styles/site.css';
-import Download from '../components/Download.astro';
-import Fill from '../components/Fill.astro';
-import { site, missing } from '../data/site.mjs';
+import '../styles/global.css';
+import DownloadDialog from '../components/DownloadDialog';
+import Footer from '../components/Footer';
+import Header from '../components/Header';
+import { missing } from '../data/site.mjs';
 const { title, description } = Astro.props;
-const here = Astro.url.pathname.replace(/\/?$/, '/');
-const nav = [['/eirs/', 'EIRS'], ['/price/', 'Price'], ['/help/', 'Help'], ['/services/', 'Services'], ['/contact/', 'Contact']];
+const path = Astro.url.pathname.replace(/\/?$/, '/');
 ---
 <!doctype html>
 <html lang="en">
@@ -18,35 +18,16 @@ const nav = [['/eirs/', 'EIRS'], ['/price/', 'Price'], ['/help/', 'Help'], ['/se
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta name="theme-color" content="#7ea9ea" />
+    <meta name="theme-color" content="#ffffff" />
     {missing.length > 0 && <meta name="robots" content="noindex" />}
     <link rel="icon" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/img/touch.png" />
   </head>
   <body>
-    <a class="skip" href="#main">Skip to the text</a>
-    <header>
-      <a class="brand" href="/"><img src="/img/company.webp" width="48" height="47" alt="" />{site.company}</a>
-      <nav aria-label="Main">
-        {nav.map(([href, name]) => <a href={href} aria-current={here === href ? 'page' : undefined}>{name}</a>)}
-      </nav>
-      <Download small />
-    </header>
+    <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:p-3" href="#main">Skip to the text</a>
+    <Header path={path} client:load />
     <main id="main"><slot /></main>
-    <footer>
-      <div>
-        <p class="maker"><img src="/img/company.webp" width="56" height="55" alt="" /><strong>{site.company}</strong></p>
-        <p>Maker of EIRS, the Enterprise Intelligence Retrieval System. Custom software, business automation, private AI and practical training. Registered in Ghana.</p>
-      </div>
-      <address>
-        <a href={`mailto:${site.email}`}>{site.email}</a>
-        <Fill k="phone" label="phone number" />
-        <Fill k="address" label="business address" />
-      </address>
-      <nav aria-label="More">
-        {[...nav, ['/privacy/', 'Privacy'], ['/agreement/', 'License agreement']].map(([href, name]) => <a href={href}>{name}</a>)}
-      </nav>
-      <p class="fine">© {new Date().getFullYear()} {site.company}. Windows is a trademark of Microsoft.</p>
-    </footer>
+    <Footer />
+    <DownloadDialog client:load />
   </body>
 </html>

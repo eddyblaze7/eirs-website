@@ -1,9 +1,0 @@
----
-import { site } from '../data/site.mjs';
-const { small } = Astro.props;
----
-{site.downloadUrl
-  ? <a class="btn" href={site.downloadUrl}>{small ? 'Download' : 'Download EIRS for Windows'}</a>
-  : small
-    ? <a class="btn" href="/eirs/#download">Download</a>
-    : <a class="btn" href={`mailto:${site.email}?subject=EIRS%20free%20trial`}>Ask for the free trial</a>}
