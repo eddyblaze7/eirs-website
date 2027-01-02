@@ -66,11 +66,11 @@ export default function DownloadDialog() {
               <li className="flex gap-3"><HardDrive size={20} className="mt-0.5 shrink-0 text-aqua" aria-hidden /><span>Keep about 5 GB of disk space free. At the first start, EIRS gets its models (3.8 GB).</span></li>
               <li className="flex gap-3"><ShieldAlert size={20} className="mt-0.5 shrink-0 text-aqua" aria-hidden /><span>Windows may warn about the file, because it is not digitally signed yet.</span></li>
             </ul>
-            <div className="mt-6 flex gap-3">
+            <div className="sticky bottom-0 mt-3 flex gap-3 bg-white py-3">
               <a href={url} onClick={() => setStarted(true)} className={`${dark} flex-[1.5] whitespace-nowrap max-sm:px-3`}><Download size={19} aria-hidden /> Yes, download</a>
               <button type="button" onClick={close} className="min-h-12 flex-1 rounded-full border-2 border-ink px-3 font-bold hover:bg-sky/25">Cancel</button>
             </div>
-            <p className="mt-4 text-sm text-soft"><CircleCheck size={15} className="mr-1.5 inline text-aqua" aria-hidden />Read the <a href="/agreement/" className="underline">license agreement</a> first if you like.</p>
+            <p className="mt-1 text-sm text-soft"><CircleCheck size={15} className="mr-1.5 inline text-aqua" aria-hidden />Read the <a href="/agreement/" className="underline">license agreement</a> first if you like.</p>
           </>
         )}
       </div>
